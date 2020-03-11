@@ -14,3 +14,11 @@ Install the `jupyter` package.
 ```bash
 conda install -c anaconda jupyter
 ```
+
+# Usage
+
+Launch the dashboard.
+
+```bash
+jupyter notebook
+```
