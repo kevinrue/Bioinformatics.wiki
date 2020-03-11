@@ -28,7 +28,7 @@ jupyter notebook
 ## On a remote server
 
 ```
-jupyter-notebook --no-browser --port=8989
+jupyter-notebook --no-browser --port=8888
 ```
 
 Key options:
