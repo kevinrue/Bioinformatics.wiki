@@ -45,5 +45,5 @@ For instance, configure your `~/.ssh/config`.
 
 ```
 Host *
-     LocalForward 8989 localhost:8989
+     LocalForward 8989 localhost:8888
 ```
