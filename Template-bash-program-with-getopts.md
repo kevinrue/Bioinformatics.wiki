@@ -26,7 +26,7 @@ Options:
 "
 }
 
-while getopts "oh" opt; do
+while getopts "hvo" opt; do
     case "$opt" in
     h|\?)
         show_help
